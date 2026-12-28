@@ -4,6 +4,7 @@ Repositório pessoal com meus códigos de estudo em Visão Computacional com Pyt
 
 ## Arquivos
 - `src/imagem_1.py` — redimensionamento, escala de cinza e detecção facial com Haar Cascade.
+- `src/detector_carros.py` — conversão para escala de cinza e detecção de carros com Haar Cascade (`cascades/cars.xml`).
 
 ## Instalação
 ```bash
@@ -21,4 +22,12 @@ Para testar com suas próprias fotos:
 3. Execute (a partir da raiz do repositório):
 ```bash
 python src/imagem_1.py
+```
+
+## Como executar `src/detector_carros.py`
+1. Coloque uma imagem com carros em `images/car.jpg`.
+2. Coloque o classificador em `cascades/cars.xml`.
+3. Execute (a partir da raiz do repositório):
+```bash
+python src/detector_carros.py
 ```
