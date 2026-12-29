@@ -7,6 +7,7 @@ Repositório pessoal com meus códigos de estudo em Visão Computacional com Pyt
 - `src/detector_carros.py` — conversão para escala de cinza e detecção de carros com Haar Cascade (`cascades/cars.xml`).
 - `src/detector_relogio.py` — conversão para escala de cinza e detecção de relógios com Haar Cascade (`cascades/clocks.xml`).
 - `src/Detector_Face_Dlib.py` — conversão para escala de cinza e detecção facial com Dlib (detector HOG `get_frontal_face_detector`).
+- `src/Detector_Face_CNN.py` — conversão para escala de cinza e detecção facial com Dlib usando modelo CNN (`Weights/mmod_human_face_detector.dat`), exibindo a confiança de cada detecção.
 
 ## Instalação
 ```bash
@@ -49,4 +50,12 @@ python src/detector_relogio.py
 2. Execute (a partir da raiz do repositório):
 ```bash
 python src/Detector_Face_Dlib.py
+```
+
+## Como executar `src/Detector_Face_CNN.py`
+1. Coloque uma imagem com rostos em `images/people2.jpg`.
+2. Coloque o modelo em `Weights/mmod_human_face_detector.dat`.
+3. Execute (a partir da raiz do repositório):
+```bash
+python src/Detector_Face_CNN.py
 ```
