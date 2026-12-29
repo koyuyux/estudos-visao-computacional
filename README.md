@@ -5,6 +5,7 @@ Repositório pessoal com meus códigos de estudo em Visão Computacional com Pyt
 ## Arquivos
 - `src/imagem_1.py` — redimensionamento, escala de cinza e detecção facial com Haar Cascade.
 - `src/detector_carros.py` — conversão para escala de cinza e detecção de carros com Haar Cascade (`cascades/cars.xml`).
+- `src/detector_relogio.py` — conversão para escala de cinza e detecção de relógios com Haar Cascade (`cascades/clocks.xml`).
 
 ## Instalação
 ```bash
@@ -30,4 +31,12 @@ python src/imagem_1.py
 3. Execute (a partir da raiz do repositório):
 ```bash
 python src/detector_carros.py
+```
+
+## Como executar `src/detector_relogio.py`
+1. Coloque uma imagem com relógios em `images/clock.jpg`.
+2. Coloque o classificador em `cascades/clocks.xml`.
+3. Execute (a partir da raiz do repositório):
+```bash
+python src/detector_relogio.py
 ```
