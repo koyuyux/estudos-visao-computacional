@@ -8,6 +8,7 @@ Repositório pessoal com meus códigos de estudo em Visão Computacional com Pyt
 - `src/detector_relogio.py` — conversão para escala de cinza e detecção de relógios com Haar Cascade (`cascades/clocks.xml`).
 - `src/Detector_Face_Dlib.py` — conversão para escala de cinza e detecção facial com Dlib (detector HOG `get_frontal_face_detector`).
 - `src/Detector_Face_CNN.py` — conversão para escala de cinza e detecção facial com Dlib usando modelo CNN (`Weights/mmod_human_face_detector.dat`), exibindo a confiança de cada detecção.
+- `src/Camera_Face.py` — detecção facial em tempo real pela webcam usando Haar Cascade (`cascades/haarcascade_frontalface_default.xml`).
 
 ## Instalação
 ```bash
@@ -59,3 +60,12 @@ python src/Detector_Face_Dlib.py
 ```bash
 python src/Detector_Face_CNN.py
 ```
+
+## Como executar `src/Camera_Face.py`
+1. Coloque o classificador em `cascades/haarcascade_frontalface_default.xml`.
+2. Certifique-se de ter uma webcam conectada.
+3. Execute (a partir da raiz do repositório):
+```bash
+python src/Camera_Face.py
+```
+4. Pressione `q` para fechar a janela do vídeo.
